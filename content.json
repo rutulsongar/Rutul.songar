@@ -1,0 +1,620 @@
+{
+  "site": {
+    "name": "Rutul Songar",
+    "role": "Multidisciplinary Designer",
+    "positioning": "UI/UX · Branding · Product Design · Creative Strategy",
+    "experience": "1.5+ years",
+    "headline": "I design the products, brands and stories that make complex technology easy to use and easy to trust.",
+    "about": [
+      "I am a multidisciplinary designer with 1.5+ years of experience across product interfaces, brand identity, corporate communication and motion. My work sits where enterprise technology meets everyday users: telecom billing, mobile money, fibre services, agri supply chains and public health onboarding.",
+      "I work on the whole chain of a product's presence. The same platform may need an app screen, a datasheet, a brochure, an exhibition wall and an explainer video. I design each for its audience and keep them recognisably one company.",
+      "I am growing toward Product Design, Creative Direction and Product Marketing Strategy, and I am looking for teams where design is part of how the business explains and sells what it builds."
+    ],
+    "bring": [
+      ["Interface thinking", "Dashboards, mobile apps and admin portals with a clear hierarchy of information."],
+      ["Brand range", "Identity systems, moodboards, brochures and datasheets that hold one visual language."],
+      ["Business context", "Layouts and stories built around who is buying, using or approving the product."],
+      ["Production reach", "Exhibition graphics, motion explainers and AI-assisted creative production."]
+    ],
+    "process": [
+      ["Understand", "Read the product, the audience and the decision the design has to support before opening a canvas."],
+      ["Structure", "Sort content into a hierarchy: what a first-time viewer must see, what a buyer checks, what an operator needs."],
+      ["Design", "Build the layout, type and colour around that hierarchy. Pick the format that suits the work, from app screen to printed spread."],
+      ["Systemise", "Reuse colour, grid, icon style and components so every touchpoint reads as one brand."],
+      ["Refine", "Review in context, in mockups and at real sizes, then tighten spacing, wording and detail."]
+    ],
+    "experienceList": [
+      {
+        "role": "Multidisciplinary Designer",
+        "org": "Work shown for Keyanna Technology and Nivtrix",
+        "period": "1.5+ years",
+        "points": [
+          "Product UI for mobile apps and web admin portals",
+          "Brand identity and moodboards for technology brands",
+          "Brochures, datasheets and company profile layouts",
+          "Exhibition booth and signage graphics",
+          "Explainer video and motion graphics, including AI-assisted production"
+        ]
+      }
+    ],
+    "skills": [
+      ["Product design", ["UI design", "UX structure", "Mobile apps", "SaaS products", "Enterprise dashboards", "Admin portals"]],
+      ["Brand and visual communication", ["Brand identity", "Moodboards", "Corporate communication", "Brochures", "Presentations", "Infographics"]],
+      ["Marketing and strategy", ["Creative strategy", "Product marketing", "Digital campaigns", "Exhibition and event branding"]],
+      ["Motion and production", ["Video production", "Motion graphics", "AI-assisted creative production"]]
+    ],
+    "growing": ["Product Design", "Creative Direction", "Product Marketing Strategy"],
+    "tools": ["Figma", "Presentation and print layout", "Video and motion tools", "AI-assisted creative tools"],
+    "contact": { "email": "", "linkedin": "", "phone": "", "location": "" }
+  },
+  "projects": [
+    {
+      "id": "farmer-supply",
+      "title": "Farmer Supply Management System",
+      "short": "Farmer Supply",
+      "kind": "dashboard",
+      "category": "product",
+      "discipline": "Product Design · Mobile and Enterprise Dashboard",
+      "tagline": "One workflow from farm gate to supply desk, designed as a mobile app and an admin portal.",
+      "tone": "#2f8f5b",
+      "featured": true,
+      "cover": "assets/farmer-supply-hero.jpg",
+      "pos": "50% 50%",
+      "exec": {
+        "context": "A connected pair of products for agricultural supply. Farmers see their produce, rates, payments and alerts on mobile. Supply administrators work in a web portal called Supply.",
+        "objective": "Give farmers one place to track what they have submitted and when they are paid, and give the supply team filterable, exportable records and stock visibility.",
+        "contribution": "Interface design for the farmer app (five screens) and the admin portal (Reports and Inventory screens).",
+        "deliverables": "5 mobile screens, 2 desktop screens, case study presentation boards, device mockups.",
+        "relevance": "Clear payment and verification status reduces back-and-forth between farmers and coordinators. Exportable reports and stock views support day-to-day collection operations."
+      },
+      "overview": "Farmer Supply Management System connects the people who grow produce with the team that collects, verifies and pays for it. The farmer app opens on a daily dashboard of produce submitted, pending verification, today's rate and payments due. The Supply web portal gives administrators produce collection reports and an inventory table across centres such as Surat and Nashik.",
+      "objectives": [
+        "Show a farmer what was submitted, what is verified and what is still unpaid, without a phone call.",
+        "Let administrators filter collection reports by location, crop and exporter, and export them as CSV or Excel.",
+        "Keep stock level, available quantity and damage adjustments visible per crop."
+      ],
+      "sections": [
+        { "h": "The Problem", "tag": "interpreted", "p": "Produce collection depends on small facts that change daily: quantity, rate, verification and payment date. Farmers need those answers directly. The supply team needs the same records in a form they can audit and reconcile." },
+        { "h": "The Challenge", "tag": "interpreted", "p": "Two audiences share one data set but work in different conditions. The farmer view has to be glanceable on a phone. The admin view has to stay dense and scannable on a desktop." },
+        { "h": "Research and Understanding", "tag": "confirm", "p": "No research material was supplied, so this is a design hypothesis. The screens suggest farmers return to three questions: what did I submit, what is today's rate, and when will I be paid. This should be validated with farmer interviews or collection-centre feedback." },
+        { "h": "Design Strategy", "tag": "interpreted", "p": "The mobile app uses a five-tab bar (Dashboard, My Produce, Payments, Alerts, More) so each recurring question is one tap away. The portal uses a persistent left rail (Dashboard, Supply, Farmer, Inventory, Reports) with tabbed report types and filters above a table." },
+        { "h": "Key Design Decisions", "tag": "verified", "items": [
+          "Status is labelled and colour-coded (Pending Verification, Verified, Paid, Received, Pending Payment) so state reads before numbers.",
+          "Today's rate and the Commit Produce action sit together on the dashboard, next to the crop they refer to.",
+          "Green carries the agricultural identity. Amber and blue mark pending and informational states.",
+          "CSV and Excel export are first-class actions in Reports, matching how back-office teams reconcile data.",
+          "Inventory shows stock level, available quantity and dated damage adjustments side by side."
+        ] },
+        { "h": "Difficulties and Constraints", "tag": "confirm", "p": "Potential challenges visible in the material: dense tables with many columns, mixed units (kg and ₹), several locations, and a farmer audience that may need local-language support. The More screen already includes a Language setting. These are design challenges to confirm, not claims about the project history." },
+        { "h": "Outcome and Learnings", "tag": "verified", "p": "The result is a pair of interfaces that share one visual language and data model. No usage data was provided, so no performance claims are made." }
+      ],
+      "learnings": "Designing mobile and admin views of the same data showed how much the hierarchy changes with context: status first for farmers, filters and exports first for administrators.",
+      "improve": "Validate the flows with farmers and supply staff, add local-language versions, design empty, error and offline states, and document the components as a shared design system.",
+      "media": [
+        { "src": "assets/farmer-screens-board.jpg", "alt": "Farmer Supply admin dashboard screens and five farmer mobile app screens", "caption": "Admin portal (Reports, Inventory) and the five farmer app screens" },
+        { "src": "assets/farmer-case-board.jpg", "alt": "Farmer Supply Management System case study presentation board", "caption": "Case study presentation board" }
+      ],
+      "confirm": [
+        "What was your exact role: sole designer, or part of a team? Did you handle research or handoff?",
+        "Is the data on screen sample data, or from a real collection programme?",
+        "Which centres, crops and user groups was this built for? Was it built for a client or for an internal product?",
+        "Do you have wireframes or earlier iterations to show?",
+        "Some interface labels read oddly (\"Hmes\", \"Eamagement\", \"Epsl Inventory\"). Should these be corrected in the mockups?"
+      ]
+    },
+    {
+      "id": "savanna-app",
+      "title": "Savanna Mobile App",
+      "short": "Savanna",
+      "kind": "ui",
+      "category": "product",
+      "discipline": "UI/UX · Mobile Digital Services",
+      "tagline": "Broadband, wallet and support in one app, shown across seven focused screens.",
+      "tone": "#f28c12",
+      "featured": true,
+      "cover": "assets/savanna-screens.jpg",
+      "pos": "50% 8%",
+      "exec": {
+        "context": "A customer self-service app for a fibre and mobile-money operator. Amounts are in UGX and phone numbers use +256.",
+        "objective": "Let customers check their plan, pay, send money and raise support tickets without visiting an office or calling support.",
+        "contribution": "Mobile interface design of the seven screens shown and their app-store style presentation.",
+        "deliverables": "7 mobile screens, presentation board with feature headlines.",
+        "relevance": "Self-service for plan status, payments and tickets lowers support load and keeps the operator's wallet and broadband in one customer relationship."
+      },
+      "overview": "Savanna groups the daily tasks of a connected household: see the active service, renew or upgrade it, review payments, send money to another wallet, and open a support ticket for a fibre issue. Orange is the single brand colour. A five-item bottom bar with a central QR action keeps navigation constant.",
+      "objectives": [
+        "Show active services and wallet balance on the first screen, with Renew, Recharge, Upgrade, Payment Details and Subscription History as direct actions.",
+        "Make payment and transaction records searchable, filterable and downloadable.",
+        "Turn a support request into a short form with the service, issue and account already scoped."
+      ],
+      "sections": [
+        { "h": "The Problem", "tag": "interpreted", "p": "A customer with broadband and a wallet would otherwise deal with several channels: an agent to renew, a call centre for faults, another app for money. The interface appears designed to bring these tasks into one place." },
+        { "h": "The Challenge", "tag": "interpreted", "p": "Account numbers, transaction IDs, plan dates and ticket details are data-heavy. The design has to keep them legible on a small screen while the primary action stays obvious." },
+        { "h": "Research and Understanding", "tag": "confirm", "p": "No research was supplied. The structure suggests a hypothesis that the most frequent tasks are renewal, payment checks and fault reporting. This needs validation with usage data or customer interviews." },
+        { "h": "Design Strategy", "tag": "interpreted", "p": "Home leads with service status and a grid of five actions. Detail screens use a Back header and one primary orange action (Create Ticket, Proceed, Save). Tabs separate Fiber from Wallet tickets and Savanna from Other Wallets transfers." },
+        { "h": "Key Design Decisions", "tag": "verified", "items": [
+          "One brand colour. Orange headers and buttons mark the places where the user can act.",
+          "Payment Details lists account number, status, payer, mode, date, transaction ID and amount in a repeatable block.",
+          "Transaction History filters by All, Sent and Received, supports search by ID or amount, and offers a statement download.",
+          "Create Ticket uses dropdowns for service, problem domain and sub-domain so reports arrive structured.",
+          "Each presentation panel carries a short benefit headline and floating labels (Plan Active, Payment Status, Ticket Details) that explain the screen."
+        ] },
+        { "h": "Difficulties and Constraints", "tag": "confirm", "p": "Potential challenges: dense label-value lists, long forms on mobile, and two product lines (fibre and wallet) with different vocabularies. Confirm which of these you actually worked through." },
+        { "h": "Outcome and Learnings", "tag": "verified", "p": "A consistent seven-screen flow across service, payment and support. No adoption or support-volume results were provided and none are claimed." }
+      ],
+      "learnings": "Presenting each screen with a one-line benefit made the flow readable for non-designers and showed how product copy and layout work together.",
+      "improve": "Add accessibility checks on the orange and white contrast, design loading and error states, and test the ticket form with real customers.",
+      "media": [
+        { "src": "assets/savanna-screens.jpg", "alt": "Seven Savanna mobile app screens on orange panels", "caption": "Home, service details, payment details, tickets, transaction history, create ticket and send money" }
+      ],
+      "confirm": [
+        "Is Savanna a client product or an internal one, and is it live?",
+        "What was your role beyond screen design (flows, research, design system, handoff)?",
+        "Do you have the original Figma flows or earlier iterations to show?"
+      ]
+    },
+    {
+      "id": "pmjay-app",
+      "title": "PM-JAY Ayushman Bharat Health App",
+      "short": "PM-JAY App",
+      "kind": "ui",
+      "category": "product",
+      "discipline": "UI/UX · Public Health Onboarding",
+      "tagline": "A calm, OTP-based start to registration and scheme access for a national health programme.",
+      "tone": "#1f8a3f",
+      "featured": true,
+      "cover": "assets/pmjay-mockups.jpg",
+      "pos": "50% 40%",
+      "exec": {
+        "context": "Onboarding screens for a mobile app that supports registration, login and benefit management for the Ayushman Bharat PM-JAY scheme.",
+        "objective": "Get a citizen from first launch to an authenticated account with as little friction as possible.",
+        "contribution": "Interface design of the splash, login, sign-up and error screens, plus the presentation mockups.",
+        "deliverables": "Splash, OTP login, sign-up and error-state screens; device and desktop mockups.",
+        "relevance": "A clear first-run flow matters most for a public scheme, where users vary widely in digital confidence."
+      },
+      "overview": "The flow opens on a language selector and the scheme identity with two choices, Get Started and Login. Login asks for a mobile number and sends an OTP. Sign-up collects name, mobile number, gender, state, city, PIN code and card number. A red banner handles the case where a number is not registered.",
+      "objectives": [
+        "Let users choose their language before anything else.",
+        "Keep login to one field and one action.",
+        "Collect only the details needed to match a user to the scheme."
+      ],
+      "sections": [
+        { "h": "The Problem", "tag": "interpreted", "p": "A national scheme reaches people with very different levels of digital experience. Registration has to feel short and reassuring, and a wrong number has to be easy to recover from." },
+        { "h": "The Challenge", "tag": "interpreted", "p": "Balance an official, trustworthy tone with the warmth of a consumer app, while collecting enough fields to verify eligibility." },
+        { "h": "Research and Understanding", "tag": "confirm", "p": "No research was supplied. A reasonable hypothesis is that mobile-number OTP login suits users who do not remember passwords. This needs validation." },
+        { "h": "Design Strategy", "tag": "interpreted", "p": "A white canvas with green as the only action colour keeps focus on the primary button. Short forms, icons beside each field, and dropdowns for State and City reduce typing. The footer line \"Better Care. Everywhere.\" reinforces the promise." },
+        { "h": "Key Design Decisions", "tag": "verified", "items": [
+          "Language selector sits at the top of the splash screen.",
+          "Primary action is a solid green button. The secondary action is an outlined button of the same size.",
+          "The login screen states the consent line (Terms and Privacy Policy) next to the Get OTP action.",
+          "The not-found state is a full-width red banner with a clear instruction to register first.",
+          "Feature chips in the presentation (Easy Registration, OTP-based Login, Scheme Access) summarise the flow for reviewers."
+        ] },
+        { "h": "Difficulties and Constraints", "tag": "confirm", "p": "Potential challenges: using an established government identity, supporting many languages, and designing for low-end devices. Confirm which applied." },
+        { "h": "Outcome and Learnings", "tag": "verified", "p": "A complete first-run flow with a defined error state. No user testing results were provided and none are claimed." }
+      ],
+      "learnings": "Error and empty states are part of the first impression. Designing the not-found banner alongside the happy path made the flow feel finished.",
+      "improve": "Add OTP entry and resend states, accessibility checks for text size, and localised versions of each screen.",
+      "media": [
+        { "src": "assets/pmjay-mockups.jpg", "alt": "PM-JAY app splash, login and sign-up screens in device and laptop mockups", "caption": "Splash, login and sign-up screens in context" }
+      ],
+      "confirm": [
+        "Is this a concept design or work done for the scheme or a vendor? The page currently says only that you designed the screens.",
+        "Do you want the real scheme logo shown? Using it is fine for a concept, but it should be labelled as one.",
+        "The sign-up screen title reads \"Jqin Your Healthcare Journey\" in one mockup. Should that be fixed to \"Join\"?"
+      ]
+    },
+    {
+      "id": "nivtrix-identity",
+      "title": "Nivtrix Brand Identity",
+      "short": "Nivtrix Identity",
+      "kind": "brand",
+      "category": "brand",
+      "discipline": "Brand Identity · Visual Language",
+      "tagline": "A magenta-to-plum identity for modern, intelligent and connected enterprise technology.",
+      "tone": "#d51b8b",
+      "featured": true,
+      "cover": "assets/nivtrix-brand-board.jpg",
+      "pos": "50% 50%",
+      "exec": {
+        "context": "A moodboard and identity direction for Nivtrix, a telecom and enterprise software brand with the line \"design to simplify\".",
+        "objective": "Define one visual language that can carry a website, presentations, stationery and signage.",
+        "contribution": "Visual direction, palette, typography choice and the applications shown on the board.",
+        "deliverables": "Logo lockup with N mark, colour palette, typography, graphic elements, brand attributes, website, card and presentation applications.",
+        "relevance": "A recognisable identity gives a software company with many products one face in front of operators, banks and partners."
+      },
+      "overview": "The identity pairs an N monogram, drawn as a folded ribbon with circuit traces, with a rounded lowercase wordmark and the line \"design to simplify\". The palette runs from hot magenta (#FF0088) through #D51B8B and #80298B to deep plum (#54205F), with a cool off-white (#F2F4F8). A geometric sans-serif handles type.",
+      "objectives": [
+        "Express connected, scalable and intelligent technology without relying on stock tech imagery alone.",
+        "Provide graphic elements that work as backgrounds: circuit lines, dot waves and network nodes.",
+        "Show the identity applied to the touchpoints a buyer meets first."
+      ],
+      "sections": [
+        { "h": "Brand Background", "tag": "interpreted", "p": "Nivtrix presents a platform of telecom and fintech products. The identity needs to feel enterprise-ready and approachable at the same time." },
+        { "h": "Brand Personality", "tag": "verified", "p": "The board names six attributes: connected, scalable, intelligent, reliable, integrated and future-ready." },
+        { "h": "Concept Development", "tag": "interpreted", "p": "The N is built from a single ribbon form with circuit traces inside it, joining a human gesture to a network idea. The wordmark's rounded forms keep that technical mark friendly." },
+        { "h": "Colour and Typography", "tag": "verified", "p": "Five documented colours with hex values, and a geometric sans-serif shown with a full alphabet. Gradients run from magenta to plum." },
+        { "h": "Visual Exploration and Applications", "tag": "verified", "items": [
+          "Graphic elements: circuit pattern, dot wave, node network, halftone dots.",
+          "Visual references: fibre optics, a connected skyline, a data centre aisle, a telecom tower.",
+          "Applications: website hero (\"Enterprise Technology for a Connected World\"), business cards, company presentation cover, tower photo with headline."
+        ] }
+      ],
+      "learnings": "A good moodboard is also a specification. Showing palette, type, patterns and applications together made the direction easy to approve and reuse.",
+      "improve": "Add clear-space and minimum-size rules, a monochrome logo and a short usage guide.",
+      "media": [
+        { "src": "assets/nivtrix-brand-board.jpg", "alt": "Nivtrix brand identity moodboard with logo, palette, typography and applications", "caption": "Brand identity moodboard" }
+      ],
+      "confirm": [
+        "Did you design the logo and N mark, or the moodboard and applications around an existing logo?",
+        "The brochure mockup uses a navy and blue treatment, while the datasheet and banner use magenta. Is the magenta system the current one?",
+        "Some moodboard imagery looks AI-assisted. Do you want that stated on the page?"
+      ]
+    },
+    {
+      "id": "niverse-identity",
+      "title": "NIVerse Brand Identity",
+      "short": "NIVerse",
+      "kind": "brand",
+      "category": "brand",
+      "discipline": "Brand Identity · AI Platform Branding",
+      "tagline": "Intelligence without boundaries, built as a full logo suite and application system.",
+      "tone": "#ff0088",
+      "featured": false,
+      "cover": "assets/niverse-brand-board.jpg",
+      "pos": "50% 30%",
+      "exec": {
+        "context": "A brand expression for NIVerse, an AI-driven platform with the line \"Intelligence Without Boundaries\".",
+        "objective": "Create an identity that signals AI, connection and global reach, with enough range for product and event use.",
+        "contribution": "Logo suite, colour and gradient system, graphic language, visual direction and applications.",
+        "deliverables": "Primary logo, symbol mark, monochrome logo, palette, gradient system, typography, graphic language, seven brand applications.",
+        "relevance": "A complete suite of logo versions lets the brand appear on an app icon, a conference wall and a business card without losing recognition."
+      },
+      "overview": "The Ni monogram joins two letters into one flowing ribbon with a sphere above the i, followed by a bold NIV with a lighter \"verse\". The board defines a brand essence, three logo versions, a palette with a gradient system, a graphic language of circuits, particles and waves, and four themes of imagery.",
+      "objectives": [
+        "Convey intelligent, boundary-less, innovative, connected and confident qualities.",
+        "Provide a primary lockup, a simplified symbol and a one-colour version.",
+        "Demonstrate the identity across physical and digital touchpoints."
+      ],
+      "sections": [
+        { "h": "Brand Personality", "tag": "verified", "p": "Five attributes appear on the board: intelligent, boundary-less, innovative, connected, confident. The essence statement ties AI to connecting people, data and possibilities across industries and geographies." },
+        { "h": "Concept Development", "tag": "interpreted", "p": "The ribbon letterform suggests a path with no end, matching the idea of boundaries removed. The weight contrast in the wordmark, bold NIV against light verse, separates the company name from the platform idea." },
+        { "h": "Logo Construction", "tag": "verified", "p": "Three versions are shown: full lockup with tagline, symbol-only for small spaces, and a one-colour monochrome version." },
+        { "h": "Colour and Typography", "tag": "verified", "p": "Magenta (#FF0088), #D51B8B, purple (#80298B), near-black (#1A1A1A) and white, plus two gradient treatments. A geometric sans-serif sets all type." },
+        { "h": "Brand Applications", "tag": "verified", "items": [
+          "Business card, stationery set, desktop website and mobile app splash.",
+          "Presentation cover, social media tile and conference signage.",
+          "Visual direction themes: Intelligent Systems, Global Connectivity, Data in Motion, Beyond Boundaries."
+        ] }
+      ],
+      "learnings": "Showing the same logo on seven different surfaces tests a mark far better than showing it once on white.",
+      "improve": "Add motion guidelines for the ribbon, and test the symbol at favicon size.",
+      "media": [
+        { "src": "assets/niverse-brand-board.jpg", "alt": "NIVerse brand identity moodboard with logo suite, palette and applications", "caption": "Brand identity moodboard" }
+      ],
+      "confirm": [
+        "Is NIVerse a real product, a concept, or a sub-brand of Nivtrix?",
+        "Did you design the logo itself or the system around it?"
+      ]
+    },
+    {
+      "id": "nivtrix-bss-brochure",
+      "title": "Unified Digital BSS and Converged Billing Brochure",
+      "short": "Nivtrix BSS Brochure",
+      "kind": "brochure",
+      "category": "brand",
+      "discipline": "Corporate Communication · Editorial Design",
+      "tagline": "A telecom and fintech monetisation suite explained through diagrams a buyer can scan in minutes.",
+      "tone": "#3a3fb5",
+      "featured": true,
+      "cover": "assets/nivtrix-bss-brochure.jpg",
+      "pos": "50% 50%",
+      "exec": {
+        "context": "A company brochure for Nivtrix's Unified Digital BSS and Converged Billing Platform, aimed at telecom operators and fintech buyers.",
+        "objective": "Explain a broad, technical platform in a form that technical and commercial readers can both use.",
+        "contribution": "Editorial layout, information hierarchy, icon and diagram design for the cover and three spreads.",
+        "deliverables": "Cover, Managed Services spread, AI and Analytics spread, Future-ready Deployment spread, Billing Platform spread, branded mug and pen.",
+        "relevance": "A brochure is often the first document a telecom buyer forwards internally. It has to make the platform's scope clear without a sales call."
+      },
+      "overview": "The brochure uses a deep indigo ground with bright blue panels and white cards. The cover places the Nivtrix mark at the centre of an eight-node ecosystem, with five segments below: Retail, Wholesale, MVNO, 5G, WiFi and Fintech. Inside, each spread gives one question a visual structure: managed services as eight icon blocks, analytics as a dashboard collage, deployment as stacked layers, and billing as a hub diagram.",
+      "objectives": [
+        "Show the platform's breadth on the cover as a single connected system.",
+        "Group dense capability lists into short, scannable blocks.",
+        "Keep branding consistent down to merchandise."
+      ],
+      "sections": [
+        { "h": "Communication Objective", "tag": "interpreted", "p": "Position the suite as one converged platform for retail, wholesale, MVNO, 5G, WiFi and fintech monetisation, supported by managed services and analytics." },
+        { "h": "Content Organisation", "tag": "verified", "p": "The sequence runs from ecosystem overview to operations (Managed Services), intelligence (AI and Analytics), architecture (Future-ready Deployment) and the core product (Retail and Enterprise billing)." },
+        { "h": "Layout and Grid", "tag": "interpreted", "p": "Two-column spreads with a boxed section label at top left. Cards hold an icon, a bold heading and two lines of detail, repeated in a grid." },
+        { "h": "Information Hierarchy and Infographics", "tag": "verified", "items": [
+          "Cover: numbered nodes 01 to 08 around a glowing core.",
+          "Deployment spread: layered stack from application microservices down to carrier-grade data architecture.",
+          "Billing spread: perspective hub diagram with Digital Provisioning, Revenue Core, Operational Engine and Customer Experience."
+        ] },
+        { "h": "Typography and Colour", "tag": "interpreted", "p": "White sans-serif headings on indigo give strong contrast. Light-blue icons and cyan glows signal technology. Small body text is the main readability risk and should be checked in print." },
+        { "h": "Brand Consistency", "tag": "verified", "p": "The tagline \"One Platform. Total Telecom Intelligence.\" appears with the logo. A mug and pen carry the mark in the same indigo." }
+      ],
+      "learnings": "Technical capability lists become readable when each spread answers one question and uses one diagram type.",
+      "improve": "Increase body text size, reduce competing glows, and unify the indigo treatment with the magenta brand system if that is now the primary identity.",
+      "media": [
+        { "src": "assets/nivtrix-bss-brochure.jpg", "alt": "Nivtrix BSS brochure cover and three spreads with branded mug and pen", "caption": "Cover and spreads as a styled mockup" }
+      ],
+      "confirm": [
+        "Did you write the copy or lay out supplied text?",
+        "The mockup has small text glitches (for example \"Microsrevices\"). Should these be corrected before sending?",
+        "Is the brochure printed, or digital only?"
+      ]
+    },
+    {
+      "id": "payvia-brochure",
+      "title": "PayVia Digital Payments Brochure",
+      "short": "PayVia Brochure",
+      "kind": "brochure",
+      "category": "brand",
+      "discipline": "Corporate Communication · Editorial Design",
+      "tagline": "A dark, orange-lit brochure that moves a reader from a wallet to a digital economy.",
+      "tone": "#f28a1e",
+      "featured": false,
+      "cover": "assets/payvia-brochure.jpg",
+      "pos": "50% 50%",
+      "exec": {
+        "context": "A four-panel brochure for Keyanna Technology's PayVia mobile money platform.",
+        "objective": "Present PayVia to telecom operators, banks and fintech partners as a production-ready payments platform.",
+        "contribution": "Editorial layout, hierarchy, icon set and photography selection.",
+        "deliverables": "Cover, inside spread and back panel with About Us, QR code and contact.",
+        "relevance": "The brochure supports partner conversations at events and in outreach by stating capabilities, segments and business impact in one document."
+      },
+      "overview": "The cover, \"Powering the Future of Digital Payments\", shows a hand holding a phone with the PayVia logo and four capability callouts. The inside moves through why choose the platform, core capabilities, engineered for innovation, a wallet-to-super-app path (micro-lending, insurance distribution, rewards, partner marketplace), target segments, and business impact. The back panel presents Keyanna as a trusted execution partner, with a QR code and offices.",
+      "objectives": [
+        "Show a platform with many modules in an order a buyer follows naturally.",
+        "Tie features to outcomes in a Business Impact block: partner ecosystem, faster go-to-market, increased ARPU.",
+        "Close with a clear next step: scan, call or email."
+      ],
+      "sections": [
+        { "h": "Communication Objective", "tag": "interpreted", "p": "Position PayVia as a modular, API-first payments platform that lets a telecom or fintech grow from a simple wallet into a broader ecosystem." },
+        { "h": "Content Organisation", "tag": "verified", "p": "Cover promise, then why choose the platform, core capabilities in four groups, technical foundations, growth path, segments and impact, then About Us and contact." },
+        { "h": "Layout and Grid", "tag": "interpreted", "p": "A charcoal ground with warm gradient bands creates a clear break between sections. White panels on the back page switch to a reading layout for company information." },
+        { "h": "Visual Storytelling", "tag": "verified", "items": [
+          "Phone-in-hand cover image for an immediate product cue.",
+          "A merchant using a QR code on a phone, with a world map overlay, to suggest reach.",
+          "Four numbered target segments (01 to 04): fintech ecosystems, telecom and MVNO providers, public sector initiatives, digital banks."
+        ] },
+        { "h": "Typography and Colour", "tag": "interpreted", "p": "Orange for headings and icons against charcoal gives a strong brand signal. Orange text on white at small sizes should be tested for contrast." },
+        { "h": "Brand Consistency", "tag": "verified", "p": "The Keyanna Technology logo and tagline \"Developing Excellence\" repeat on every panel." }
+      ],
+      "learnings": "A brochure that ends in a business-impact block and a contact path gives partners something to act on, not only something to read.",
+      "improve": "Fix the text overlap in the second page's title, enlarge small capability text, and replace stock-style photography with product imagery where possible.",
+      "media": [
+        { "src": "assets/payvia-brochure.jpg", "alt": "PayVia brochure cover, inside spread and back panel", "caption": "Cover, spread and back panel mockup" }
+      ],
+      "confirm": [
+        "Did you design the Keyanna logo or use the existing one?",
+        "Where is the brochure used (events, outreach, website)?",
+        "The mockup shows a title overlap on the second panel (\"Transforming Digital Finance Ecosystems\"). Should it be corrected?"
+      ]
+    },
+    {
+      "id": "finos-datasheet",
+      "title": "FinOS Product Datasheet",
+      "short": "FinOS Datasheet",
+      "kind": "brochure",
+      "category": "brand",
+      "discipline": "Information Design · Product Marketing Collateral",
+      "tagline": "A four-page datasheet that takes a mobile money platform from headline to architecture.",
+      "tone": "#c0267f",
+      "featured": false,
+      "cover": "assets/finos-datasheet.jpg",
+      "pos": "50% 0%",
+      "exec": {
+        "context": "Product datasheet for FinOS, a next-generation mobile money platform from Keyanna Technology, branded for Nivtrix.",
+        "objective": "Give banks, telecoms and fintechs a short, structured document that covers value, features and architecture.",
+        "contribution": "Layout, hierarchy, icon work and the architecture diagram.",
+        "deliverables": "Four A4-style pages: cover, executive overview, core features, platform architecture.",
+        "relevance": "A datasheet is the document technical evaluators use to compare vendors. Clear structure shortens that comparison."
+      },
+      "overview": "Page one opens on the FinOS wordmark, a phone over a dotted globe and six Key Highlights cards. Page two holds an executive overview, a value proposition, a Why FinOS list and a dark band of ideal deployment segments. Page three organises core features into six groups with a metrics bar. Page four is a layered architecture diagram flanked by product suites and deployment options.",
+      "objectives": [
+        "Move from promise to proof in four pages.",
+        "Make features scannable as consistent cards with icons.",
+        "Show how the platform fits into a customer's systems."
+      ],
+      "sections": [
+        { "h": "Communication Objective", "tag": "interpreted", "p": "Explain FinOS as an interoperable, cloud-native platform for wallets, merchants, agents and payments, and show it is ready for enterprise deployment." },
+        { "h": "Content Organisation", "tag": "verified", "p": "Cover and highlights, then overview and value, then detailed features, then architecture and deployment readiness." },
+        { "h": "Layout and Grid", "tag": "interpreted", "p": "Pink-to-purple waves frame each page. White cards hold icons and short bullet lists in a consistent three-column grid. A dark navy band closes the page with key facts." },
+        { "h": "Infographic Development", "tag": "verified", "p": "The architecture page stacks Access Channels, API Gateway, Transaction and Financial Core, Data and Analytics, and Platform Enablers in labelled bands, with Product Suites at left and Deployment at right." },
+        { "h": "Typography and Colour", "tag": "interpreted", "p": "Magenta headings tie the sheet to the Nivtrix palette. Body text is very small and should be reviewed for print legibility." },
+        { "h": "Brand Consistency", "tag": "verified", "p": "The Nivtrix logo and line \"design to simplify\" sit top left on every page. Figures such as 99.99% availability are product claims from the datasheet copy, not results of this design work." }
+      ],
+      "learnings": "A strict card grid and a layered architecture diagram let a very technical product read as ordered rather than crowded.",
+      "improve": "Increase the minimum text size, remove duplicate content between the Core Features and Business Benefits lists, and add a one-line summary at the top of the architecture page.",
+      "media": [
+        { "src": "assets/finos-datasheet.jpg", "alt": "FinOS four-page product datasheet", "caption": "Four-page datasheet" }
+      ],
+      "confirm": [
+        "Did you write the copy or lay out supplied text?",
+        "Is the datasheet branded Nivtrix or Keyanna? The page shows the Nivtrix logo with a Keyanna footer.",
+        "Are the datasheet's performance figures approved for public use?"
+      ]
+    },
+    {
+      "id": "keyanna-booth",
+      "title": "Keyanna Technology Exhibition Booth",
+      "short": "Keyanna Booth",
+      "kind": "marketing",
+      "category": "marketing",
+      "discipline": "Exhibition and Event Branding · 3D Visualisation",
+      "tagline": "Build the network. Drive the economy. A black and ember booth for two platforms.",
+      "tone": "#e8482a",
+      "featured": true,
+      "cover": "assets/keyanna-booth-front.jpg",
+      "pos": "50% 50%",
+      "exec": {
+        "context": "Booth concept for Keyanna Technology, showing the FiberPulse GIS platform and the PayVia mobile money platform side by side.",
+        "objective": "Make two different products read as one company story at a trade show.",
+        "contribution": "Backwall graphics, messaging layout, counter branding and presentation of four views.",
+        "deliverables": "Front, angled, top-down layout and reception counter views, design element list, colour palette.",
+        "relevance": "At a crowded exhibition a booth has seconds to explain what a company does. Strong hierarchy and a single headline serve that."
+      },
+      "overview": "A central headline, \"Build the network. Drive the economy.\", sits over a glowing planet horizon. FiberPulse (network planning, survey, design, digitalisation, BOM, field operations, build, project tracking) is on the left. PayVia (wallet, onboarding, transaction controls, agents, APIs, billing, analytics, security, support) is on the right. Both are anchored by phone screens and a bar with three alliterative lines: Visionary Infrastructure, Valuable Transactions, Victorious Scale.",
+      "objectives": [
+        "Unite a fibre-mapping product and a fintech product under one headline.",
+        "Keep text readable at distance with a dark ground and bold white type.",
+        "Add warmth and light through LED edges, spotlights and seating."
+      ],
+      "sections": [
+        { "h": "Campaign Objective", "tag": "interpreted", "p": "Present Keyanna as a company that builds both the physical network and the economy that runs on it." },
+        { "h": "Visual Strategy", "tag": "verified", "p": "Black with orange and red ember light, taken from the Keyanna logo. White furniture and counter provide contrast and a clean meeting zone." },
+        { "h": "Content Hierarchy", "tag": "verified", "p": "Logo, then headline, then two product panels, then a single bar of three words. Each panel carries a product name, a one-line promise and a short list with icons." },
+        { "h": "Platform Adaptation", "tag": "verified", "items": [
+          "Backwall for long-range reading, counter for brand recall at close range.",
+          "Top-down layout view to show visitor flow: counter, table and seating.",
+          "Design elements listed: backwall branding, reception counter, visitor seating, spot lighting, carpet flooring, LED edge lighting."
+        ] },
+        { "h": "Communication Consistency", "tag": "interpreted", "p": "The tagline and logo repeat on the backwall and counter, and the two product panels use mirrored layouts." }
+      ],
+      "learnings": "Presenting four views on one board lets a client approve the whole space, not just a single hero render.",
+      "improve": "Reduce body text on the product panels, check the backwall artwork at real print size, and add a dimensioned plan.",
+      "media": [
+        { "src": "assets/keyanna-booth-front.jpg", "alt": "Keyanna Technology exhibition booth, front view", "caption": "Front view" },
+        { "src": "assets/keyanna-booth-views.jpg", "alt": "Keyanna booth presentation board with four views and palette", "caption": "Presentation board: front, angled, top view and counter" }
+      ],
+      "confirm": [
+        "Was this booth built for a real event? If so, which and when?",
+        "Did you design the structure and furniture or the graphics only?",
+        "Some product panel text in the render is garbled (for example \"API & Eppyt\"). Should it be corrected?"
+      ]
+    },
+    {
+      "id": "nivtrix-ecosystem-banner",
+      "title": "Nivtrix Ecosystem Event Banner",
+      "short": "Ecosystem Banner",
+      "kind": "marketing",
+      "category": "marketing",
+      "discipline": "Marketing Communication · Event Signage",
+      "tagline": "Nine products and one customer journey on a single stand-up banner for MVNOs and FTTH providers.",
+      "tone": "#a3238f",
+      "featured": false,
+      "cover": "assets/nivtrix-ecosystem-banner.jpg",
+      "pos": "50% 30%",
+      "exec": {
+        "context": "A pull-up banner for the Nivtrix ecosystem, co-branded with Keyanna Technology, aimed at MVNOs and FTTH providers in Africa.",
+        "objective": "Let a passer-by understand the product range and value in one glance.",
+        "contribution": "Banner layout, icon and card design, messaging hierarchy.",
+        "deliverables": "One large-format banner shown in an exhibition setting.",
+        "relevance": "A banner works as a sales pitch without a salesperson. The order of information carries the argument."
+      },
+      "overview": "The banner leads with the audience (\"Built for MVNOs and FTTH Providers\") and a promise (\"Launch Faster. Operate Smarter. Scale Seamlessly.\"). Five value icons follow, then a grid of nine products: BillOS, AAAOS, GISOS, WiFiOS, FinOS, CTRLXOS, CommOS, NetOS and INSYTE. A four-step arrow bar shows the journey, Acquire Subscribers, Activate Services, Manage Networks, Grow Revenue. The base reads \"Powering Connected Africa\" with five customer types.",
+      "objectives": [
+        "Name the audience first so the right visitors stop.",
+        "Present nine products as a tidy, equal grid.",
+        "Connect products to one customer journey."
+      ],
+      "sections": [
+        { "h": "Campaign Objective", "tag": "interpreted", "p": "Position the Nivtrix ecosystem as the end-to-end toolkit for launching and running an MVNO or FTTH business." },
+        { "h": "Audience and Positioning", "tag": "verified", "p": "MVNOs and FTTH providers are named directly. The footer lists Telcos, ISPs, MVNOs, Banks and Enterprises with an Africa map." },
+        { "h": "Visual Strategy", "tag": "verified", "p": "White ground with magenta waves and soft pink product cards. The dark purple footer anchors the banner and holds the geography message." },
+        { "h": "Content Hierarchy", "tag": "verified", "items": [
+          "Co-branded logos, then audience, then promise.",
+          "Five value icons as a quick scan row.",
+          "Nine product cards, each with a name and a one-line role.",
+          "Four-step journey as a closing strip."
+        ] },
+        { "h": "Communication Consistency", "tag": "interpreted", "p": "Card style, icon weight and colour match the Nivtrix identity and datasheet, so the banner reads as part of the same family." }
+      ],
+      "learnings": "On a banner, the sequence of audience, promise, proof and journey does more than extra copy.",
+      "improve": "Enlarge product descriptions for viewing distance and reduce the number of text sizes.",
+      "media": [
+        { "src": "assets/nivtrix-ecosystem-banner.jpg", "alt": "Nivtrix ecosystem banner for MVNOs and FTTH providers in an exhibition hall", "caption": "Stand-up banner in an exhibition setting" }
+      ],
+      "confirm": [
+        "Which event or market was this banner for?",
+        "Are all nine product names final?"
+      ]
+    },
+    {
+      "id": "savmoney-merchant-video",
+      "title": "SavMoney Merchant Ecosystem Explainer",
+      "short": "SavMoney Merchant",
+      "kind": "motion",
+      "category": "motion",
+      "discipline": "Motion Design · Product Explainer",
+      "tagline": "A 67-second walkthrough of how a small merchant registers and starts accepting payments.",
+      "tone": "#e6892a",
+      "featured": false,
+      "cover": "assets/poster-savmoney.jpg",
+      "pos": "50% 50%",
+      "video": "video/savmoney-merchant.mp4",
+      "duration": "1:07",
+      "exec": {
+        "context": "An explainer video for the SavMoney Merchant app, covering onboarding, payment tools and real-time visibility for merchants.",
+        "objective": "Show merchants and partners what the app offers and how simple registration is.",
+        "contribution": "Motion design, screen-recording composition and typography.",
+        "deliverables": "1:07 horizontal video with title card, benefit list, merchant-model message and registration walkthrough.",
+        "relevance": "A short video lets a field team or partner explain the product consistently without a live demo."
+      },
+      "overview": "The video opens on a title card with the merchant login screen and a pair of hands exchanging a phone payment. An orange circle lists three benefits, onboarding, secure payment tools and real-time visibility. A message about different merchant models for businesses of all sizes introduces a segment for small shops and sole proprietors, followed by a screen-recorded registration flow with the on-screen keyboard shown, framed by an orange arc labelled Register.",
+      "objectives": [
+        "Introduce the product in one sentence and three benefits.",
+        "Show a real registration flow instead of describing it.",
+        "Use brand orange and white throughout."
+      ],
+      "sections": [
+        { "h": "Creative Objective", "tag": "interpreted", "p": "Reduce the fear of onboarding by showing the actual steps a small merchant will take." },
+        { "h": "Storytelling Approach", "tag": "verified", "p": "Benefit first, audience second, proof third. The video moves from title to benefits to merchant types to a live registration." },
+        { "h": "Visual Direction", "tag": "verified", "p": "Flat orange and white, rounded cards and a large corner arc. The logo stays top left during the walkthrough." },
+        { "h": "Animation Style and Typography", "tag": "interpreted", "p": "Soft fades and slides between scenes, with large lowercase sans-serif captions for key messages." },
+        { "h": "Audio and Voiceover", "tag": "confirm", "p": "The file contains an audio track. Details of music or voiceover need your confirmation." }
+      ],
+      "learnings": "Screen recordings gain clarity when framed by a consistent corner shape and a one-word label for each segment.",
+      "improve": "Add captions, trim the repeated keyboard sequences, and add a closing call to action.",
+      "media": [],
+      "confirm": [
+        "Did you produce the whole video, or edit and animate supplied screen recordings?",
+        "Is there voiceover or music, and who created it?",
+        "Is SavMoney the same company as Savanna, and is it public?"
+      ]
+    },
+    {
+      "id": "agri-supply-animation",
+      "title": "Agri Supply Chain Animation",
+      "short": "Agri Animation",
+      "kind": "motion",
+      "category": "motion",
+      "discipline": "Motion Design · Illustrated Animation",
+      "tagline": "A short vector scene where a connected farm, warehouse and delivery truck come alive.",
+      "tone": "#3e9b4f",
+      "featured": false,
+      "cover": "assets/poster-agri.jpg",
+      "pos": "50% 50%",
+      "video": "video/agri-supply-animation.mp4",
+      "duration": "0:12",
+      "exec": {
+        "context": "A flat-vector animation of a supply chain scene: workers with a crate of tomatoes and a tablet, a warehouse, a tractor, a truck and a signal tower.",
+        "objective": "Communicate connected agriculture and supply in a friendly, simple visual.",
+        "contribution": "Animation of the scene elements.",
+        "deliverables": "12-second horizontal video with an end card.",
+        "relevance": "Short illustrated loops work as headers, social posts and presentation openers for agri-tech products."
+      },
+      "overview": "Two workers stand in the foreground, one holding a tomato crate and one noting on a tablet. Behind them a tractor moves across green fields, a truck passes the warehouse and signal waves pulse from a tower. The video closes on a dimmed frame with an Instagram end card.",
+      "objectives": [
+        "Show the whole chain, field, warehouse, transport and connectivity, in one frame.",
+        "Use small repeating motions to add life without distraction."
+      ],
+      "sections": [
+        { "h": "Creative Objective", "tag": "interpreted", "p": "Give an agri-tech story a human and approachable face." },
+        { "h": "Visual Direction", "tag": "verified", "p": "Flat vector illustration in greens, warm browns and white, bounded by an organic cloud-like shape." },
+        { "h": "Animation Style", "tag": "interpreted", "p": "Looped micro-motions: tractor drift, truck movement, signal pulses and a subtle camera parallax." },
+        { "h": "Audio and Voiceover", "tag": "confirm", "p": "Audio details need your confirmation." }
+      ],
+      "learnings": "Small, looping motions can carry a concept without narration.",
+      "improve": "Add on-screen text and a call to action, and export a square version for social media.",
+      "media": [],
+      "confirm": [
+        "Did you create the illustration, the animation, or both?",
+        "The end card shows the handle @METAMORPHIX. Is that your own handle or a studio credit? It is currently visible in the video.",
+        "Is this connected to the Farmer Supply project?"
+      ]
+    }
+  ]
+}
